@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModOps>
+  <ModOp Add="/TextExport/Texts">
+    <Text><Text>Стройнабор Гракхов</Text><LineId>1500059940</LineId></Text>
+    <Text><Text>Многоразовый сундук: каждое использование добавляет в торговый пост по 100 единиц каждого из 13 строительных материалов, включая кирпичи из глинозема и известняк из Эгипта.</Text><LineId>1500059941</LineId></Text>
+    <Text><Text>Казна Гракхов</Text><LineId>1500059970</LineId></Text>
+    <Text><Text>Многоразовый сундук: каждое использование приносит 250 000 денариев.</Text><LineId>1500059971</LineId></Text>
+    <Text><Text>Складское соседство</Text><LineId>1500059972</LineId></Text>
+  </ModOp>
+</ModOps>

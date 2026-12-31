@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModOps>
+  <ModOp Add="/TextExport/Texts">
+    <Text><Text>グラックス家の資材詰め合わせ</Text><LineId>1500059940</LineId></Text>
+    <Text><Text>何度でも使える箱：使うたびに13種類の建設資材が100個ずつ交易所に届く。アイギュプトの泥レンガと石灰岩レンガも入っている。</Text><LineId>1500059941</LineId></Text>
+    <Text><Text>グラックス家の金庫</Text><LineId>1500059970</LineId></Text>
+    <Text><Text>何度でも使える箱：使うたびに250,000デナリウスを獲得する。</Text><LineId>1500059971</LineId></Text>
+    <Text><Text>倉庫のご近所付き合い</Text><LineId>1500059972</LineId></Text>
+  </ModOp>
+</ModOps>

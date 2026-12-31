@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModOps>
+  <ModOp Add="/TextExport/Texts">
+    <Text><Text>그라쿠스 가문의 자재 꾸러미</Text><LineId>1500059940</LineId></Text>
+    <Text><Text>재사용 상자: 사용할 때마다 13종의 건설재가 각각 100개씩 교역소에 들어온다. 아이깁투스의 진흙벽돌과 석회석 벽돌도 포함.</Text><LineId>1500059941</LineId></Text>
+    <Text><Text>그라쿠스 가문의 금고</Text><LineId>1500059970</LineId></Text>
+    <Text><Text>재사용 상자: 사용할 때마다 250,000 데나리우스를 얻는다.</Text><LineId>1500059971</LineId></Text>
+    <Text><Text>창고 이웃</Text><LineId>1500059972</LineId></Text>
+  </ModOp>
+</ModOps>

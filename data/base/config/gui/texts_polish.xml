@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModOps>
+  <ModOp Add="/TextExport/Texts">
+    <Text><Text>Paczka materiałów Grakchów</Text><LineId>1500059940</LineId></Text>
+    <Text><Text>Skrzynia wielokrotnego użytku: każde użycie dodaje do faktorii po 100 sztuk każdego z 13 materiałów budowlanych, w tym cegły z mułu i bloki wapienne z Aegyptusu.</Text><LineId>1500059941</LineId></Text>
+    <Text><Text>Skarbiec Grakchów</Text><LineId>1500059970</LineId></Text>
+    <Text><Text>Skrzynia wielokrotnego użytku: każde użycie dodaje 250 000 denarów.</Text><LineId>1500059971</LineId></Text>
+    <Text><Text>Magazynowe sąsiedztwo</Text><LineId>1500059972</LineId></Text>
+  </ModOp>
+</ModOps>

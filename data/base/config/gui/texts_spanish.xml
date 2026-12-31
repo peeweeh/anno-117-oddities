@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModOps>
+  <ModOp Add="/TextExport/Texts">
+    <Text><Text>Paquete de materiales de los Graco</Text><LineId>1500059940</LineId></Text>
+    <Text><Text>Cofre reutilizable: cada uso añade a tu puesto comercial 100 unidades de cada uno de los 13 materiales de construcción, incluidos los ladrillos de barro y de caliza de Aegyptus.</Text><LineId>1500059941</LineId></Text>
+    <Text><Text>Tesoro de los Graco</Text><LineId>1500059970</LineId></Text>
+    <Text><Text>Cofre reutilizable: cada uso añade 250.000 denarios.</Text><LineId>1500059971</LineId></Text>
+    <Text><Text>Vecindario de almacén</Text><LineId>1500059972</LineId></Text>
+  </ModOp>
+</ModOps>

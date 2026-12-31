@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModOps>
+  <ModOp Add="/TextExport/Texts">
+    <Text><Text>Colis de matériaux des Gracques</Text><LineId>1500059940</LineId></Text>
+    <Text><Text>Coffre réutilisable : chaque utilisation ajoute à votre comptoir 100 unités de chacun des 13 matériaux de construction, y compris les briques de terre crue et de calcaire d'Aegyptus.</Text><LineId>1500059941</LineId></Text>
+    <Text><Text>Trésor des Gracques</Text><LineId>1500059970</LineId></Text>
+    <Text><Text>Coffre réutilisable : chaque utilisation ajoute 250 000 deniers.</Text><LineId>1500059971</LineId></Text>
+    <Text><Text>Voisinage d'entrepôt</Text><LineId>1500059972</LineId></Text>
+  </ModOp>
+</ModOps>

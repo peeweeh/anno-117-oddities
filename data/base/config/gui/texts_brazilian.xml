@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModOps>
+  <ModOp Add="/TextExport/Texts">
+    <Text><Text>Pacote de materiais dos Graco</Text><LineId>1500059940</LineId></Text>
+    <Text><Text>Baú reutilizável: cada uso adiciona ao seu posto comercial 100 unidades de cada um dos 13 materiais de construção, incluindo tijolos de barro e de calcário de Aegyptus.</Text><LineId>1500059941</LineId></Text>
+    <Text><Text>Tesouro dos Graco</Text><LineId>1500059970</LineId></Text>
+    <Text><Text>Baú reutilizável: cada uso adiciona 250.000 denários.</Text><LineId>1500059971</LineId></Text>
+    <Text><Text>Vizinhança do armazém</Text><LineId>1500059972</LineId></Text>
+  </ModOp>
+</ModOps>

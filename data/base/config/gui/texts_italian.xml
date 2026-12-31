@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModOps>
+  <ModOp Add="/TextExport/Texts">
+    <Text><Text>Pacco materiali dei Gracchi</Text><LineId>1500059940</LineId></Text>
+    <Text><Text>Forziere riutilizzabile: ogni utilizzo aggiunge all'avamposto commerciale 100 unità di ciascuno dei 13 materiali da costruzione, inclusi i mattoni di fango e di calcare di Aegyptus.</Text><LineId>1500059941</LineId></Text>
+    <Text><Text>Tesoro dei Gracchi</Text><LineId>1500059970</LineId></Text>
+    <Text><Text>Forziere riutilizzabile: ogni utilizzo aggiunge 250.000 denari.</Text><LineId>1500059971</LineId></Text>
+    <Text><Text>Vicinato del magazzino</Text><LineId>1500059972</LineId></Text>
+  </ModOp>
+</ModOps>

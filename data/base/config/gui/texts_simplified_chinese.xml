@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModOps>
+  <ModOp Add="/TextExport/Texts">
+    <Text><Text>格拉古建材大礼包</Text><LineId>1500059940</LineId></Text>
+    <Text><Text>可重复使用的箱子：每次使用，13种建筑材料各有100份送到贸易站，包括埃古普托斯的泥砖和石灰岩砖。</Text><LineId>1500059941</LineId></Text>
+    <Text><Text>格拉古金库</Text><LineId>1500059970</LineId></Text>
+    <Text><Text>可重复使用的箱子：每次使用获得250,000第纳里币。</Text><LineId>1500059971</LineId></Text>
+    <Text><Text>仓库好邻居</Text><LineId>1500059972</LineId></Text>
+  </ModOp>
+</ModOps>

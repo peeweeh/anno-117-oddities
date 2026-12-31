@@ -16,9 +16,29 @@
     "English": "Oddities"
   },
   "Description": {
-    "English": "Small overpowered extras. Warehouses and Granaries get 6/8/12 loading slots, +50t storage, and give nearby residents +1 Health and +1 Fire Safety. Two reusable chests: 100 of every Construction Material, and 250,000 Denarii. Pax Amicitia research greatly improves positive diplomacy."
+    "English": "Small overpowered extras. Warehouses and Granaries get 6/8/12 loading slots, +50t storage, and give nearby residents +1 Health and +1 Fire Safety. Two reusable chests: 100 of every Construction Material, and 250,000 Denarii. Pax Amicitia research greatly improves positive diplomacy.",
+    "German": "Kleine übermächtige Extras: Lagerhäuser mit mehr Ladeplätzen und Lagerraum, die Nachbarn gesünder und brandsicherer machen, zwei unerschöpfliche Truhen (Baumaterial und 250.000 Denare) und viel stärkere positive Diplomatie durch Pax Amicitia.",
+    "French": "Petits extras surpuissants : des entrepôts avec plus de postes de chargement et de stockage, qui améliorent santé et sécurité incendie des voisins, deux coffres sans fond (matériaux et 250 000 deniers) et une diplomatie positive bien plus forte avec Pax Amicitia.",
+    "Spanish": "Pequeños extras desmesurados: almacenes con más puntos de carga y capacidad que mejoran la salud y la seguridad contra incendios de los vecinos, dos cofres sin fondo (materiales y 250.000 denarios) y una diplomacia positiva mucho más fuerte con Pax Amicitia.",
+    "Italian": "Piccoli extra esagerati: magazzini con più postazioni di carico e spazio, che migliorano salute e sicurezza antincendio dei vicini, due forzieri senza fondo (materiali e 250.000 denari) e una diplomazia positiva molto più forte con Pax Amicitia.",
+    "Polish": "Drobne, przesadnie mocne dodatki: magazyny z większą liczbą stanowisk i miejscem, które poprawiają zdrowie i ochronę przeciwpożarową sąsiadów, dwie skrzynie bez dna (materiały i 250 000 denarów) oraz znacznie silniejsza pozytywna dyplomacja dzięki Pax Amicitia.",
+    "Russian": "Маленькие, но чрезмерно сильные дополнения: склады с большим числом погрузочных мест и вместимостью, улучшающие здоровье и пожарную безопасность соседей, два бездонных сундука (материалы и 250 000 денариев) и гораздо более сильная дипломатия с Pax Amicitia.",
+    "Japanese": "ちょっとした強すぎるおまけ。積み込み場所と容量が増えた倉庫は近隣の健康と火災安全度も上げる。底なしの箱が2つ（建設資材と250,000デナリウス）、Pax Amicitiaで友好外交が大幅に強化。",
+    "Korean": "작지만 지나치게 강한 추가 요소. 적재 자리와 저장량이 늘어난 창고는 이웃의 보건과 소방 안전도 올린다. 바닥 없는 상자 두 개(건설재와 250,000 데나리우스), Pax Amicitia로 우호 외교 대폭 강화.",
+    "Chinese": "小而过分强力的附加内容：仓库装卸位和容量增加，还能提升邻居的健康度与消防安全；两个掏不空的箱子（建筑材料和250,000第纳里币）；Pax Amicitia大幅增强友好外交。",
+    "Taiwanese": "小而過分強力的附加內容：倉庫裝卸位和容量增加，還能提升鄰居的健康度與消防安全；兩個掏不空的箱子（建築材料和250,000第納里幣）；Pax Amicitia大幅增強友好外交。"
   },
   "Category": {
-    "English": "Gameplay"
+    "English": "Gameplay",
+    "German": "Spielmechanik",
+    "French": "Gameplay",
+    "Spanish": "Jugabilidad",
+    "Italian": "Gameplay",
+    "Polish": "Rozgrywka",
+    "Russian": "Геймплей",
+    "Japanese": "ゲームプレイ",
+    "Korean": "게임플레이",
+    "Chinese": "玩法",
+    "Taiwanese": "玩法"
   }
 }

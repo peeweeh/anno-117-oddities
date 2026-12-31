@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModOps>
+  <ModOp Add="/TextExport/Texts">
+    <Text><Text>Baumaterial-Paket der Gracchen</Text><LineId>1500059940</LineId></Text>
+    <Text><Text>Wiederverwendbare Truhe: Jede Nutzung liefert deinem Kontor 100 Stück von jedem der 13 Baumaterialien, inklusive Lehmziegeln und Kalksteinziegeln aus Aegyptus.</Text><LineId>1500059941</LineId></Text>
+    <Text><Text>Schatzkammer der Gracchen</Text><LineId>1500059970</LineId></Text>
+    <Text><Text>Wiederverwendbare Truhe: Jede Nutzung bringt 250.000 Denare.</Text><LineId>1500059971</LineId></Text>
+    <Text><Text>Lagerhaus-Nachbarschaft</Text><LineId>1500059972</LineId></Text>
+  </ModOp>
+</ModOps>
