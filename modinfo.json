@@ -1,0 +1,24 @@
+{
+  "Anno": 8,
+  "ModID": "oddities-mrfixit",
+  "Version": "1.0.0",
+  "CreatorName": "mrfixit",
+  "CreatorContact": "https://github.com/peeweeh/anno-117-oddities",
+  "Difficulty": "cheat",
+  "Dependencies": {
+    "LoadAfter": ["super-specialists-mod"]
+  },
+  "GameSetup": {
+    "RequiresNewGame": false,
+    "SafeToRemove": false
+  },
+  "ModName": {
+    "English": "Oddities"
+  },
+  "Description": {
+    "English": "Small overpowered extras. Warehouses and Granaries get 6/8/12 loading slots, +50t storage, and give nearby residents +1 Health and +1 Fire Safety. Two reusable chests: 100 of every Construction Material, and 250,000 Denarii. Pax Amicitia research greatly improves positive diplomacy."
+  },
+  "Category": {
+    "English": "Gameplay"
+  }
+}

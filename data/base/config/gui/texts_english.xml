@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModOps>
+  <ModOp Add="/TextExport/Texts">
+    <Text><Text>Gracchi Materials Care Package</Text><LineId>1500059940</LineId></Text>
+    <Text><Text>Reusable chest: every use adds 100 of each of the 13 Construction Materials to your trading post, including Mud Bricks and Limestone Bricks from Aegyptus.</Text><LineId>1500059941</LineId></Text>
+    <Text><Text>Gracchi Treasury</Text><LineId>1500059970</LineId></Text>
+    <Text><Text>Reusable chest: every use adds 250,000 Denarii.</Text><LineId>1500059971</LineId></Text>
+    <Text><Text>Warehouse Neighbourhood</Text><LineId>1500059972</LineId></Text>
+  </ModOp>
+</ModOps>

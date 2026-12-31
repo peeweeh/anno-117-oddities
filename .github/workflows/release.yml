@@ -1,0 +1,57 @@
+﻿name: Create mod.io Release
+
+on:
+  push:
+    tags:
+      - 'v*.*.*'  # Triggers on version tags like v1.0.0, v1.2.3, etc.
+
+jobs:
+  build-and-release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+      
+      - name: Extract version from tag
+        id: get_version
+        run: echo "VERSION=${GITHUB_REF#refs/tags/v}" >> $GITHUB_OUTPUT
+
+      - name: Reject personal-range GUIDs
+        run: |
+          # 2001000000-2001009999 is the community registry's personal-use range; mod.io reviewers flag it
+          if grep -rnE '\b200100[0-9]{4}\b' data/ modinfo.json; then
+            echo "Personal-range GUID found in shipped files"
+            exit 1
+          fi
+      
+      - name: Create mod.io package
+        run: |
+          # Create zip file with clean folder structure
+          # Extract will create anno-117-oddities folder in mods directory
+          mkdir -p anno-117-oddities
+          cp -r modinfo.json data/ README.md LICENSE anno-117-oddities/
+          zip -r anno-117-oddities-v${{ steps.get_version.outputs.VERSION }}.zip anno-117-oddities/
+          
+          # Show what's included
+          echo "📦 Package contents:"
+          unzip -l anno-117-oddities-v${{ steps.get_version.outputs.VERSION }}.zip
+      
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v1
+        with:
+          files: anno-117-oddities-v${{ steps.get_version.outputs.VERSION }}.zip
+          body: |
+            ## Oddities v${{ steps.get_version.outputs.VERSION }}
+            
+            ### Changes in this Release
+
+            ${{ github.event.head_commit.message }}
+            
+          generate_release_notes: true
+          draft: false
+          prerelease: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

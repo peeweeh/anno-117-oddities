@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModOps>
+  <!-- Albion's marsh warehouses are the only warehouse template without EffectSource, which area effects need. -->
+  <ModOp Type="add" Template="Warehouse_Marsh" Path="/Properties">
+    <EffectSource />
+  </ModOp>
+</ModOps>
