@@ -1,51 +1,47 @@
-# Oddities
+![Oddities](img/modio-cover-1.0.0.jpg)
 
-[![Version](https://img.shields.io/badge/version-1.0.0-blue)](https://github.com/peeweeh/anno-117-oddities/releases)
+# 🧺 Oddities
 
-Small overpowered extras for Anno 117: Pax Romana. Everything here used to live in, or was too odd for, [Super Specialists](https://github.com/peeweeh/anno-117-super-specialists).
+**The junk drawer of the Roman Empire.** For Anno 117: Pax Romana.
 
-## Features
+## ✨ In the drawer
 
-**Warehouses and Granaries**
-- 6 loading slots on level 1, 8 on level 2, 12 on level 3
-- +50t storage on every tier
-- Nearby residents get +1 Health and +1 Fire Safety
+| Thing | You get |
+|---|---|
+| 📦 Warehouses, Granaries | 6 / 8 / 12 loading slots, +50t storage |
+| 🏡 Good neighbours | +1 Health, +1 Fire Safety nearby |
+| 🧱 Materials chest | 100 of all 13 construction materials |
+| 💰 Treasury | 250,000 Denarii |
+| 🕊️ Pax Amicitia | Much friendlier diplomacy |
 
-**Reusable chests**, granted automatically and never used up
-- **Gracchi Materials Care Package**: 100 of each of the 13 Construction Materials, including Mud Bricks and Limestone Bricks from Aegyptus
-- **Gracchi Treasury**: 250,000 Denarii
+Both chests are free and never run out.
 
-**Diplomacy**
-- Pax Amicitia research greatly improves positive actions. War and feud penalties are unchanged.
+## 📦 Install
 
-## Install
+1. Unzip into `Documents\Anno 117 - Pax Romana\mods`.
+2. Restart the game.
 
-- Copy this folder into `Documents\Anno 117 - Pax Romana\mods`.
-- Works on existing saves and without Super Specialists.
-- With Super Specialists, use 3.0.0 or newer. On 2.x nothing doubles, but that version's own materials chest is used.
+Works alone, or with [Super Specialists](https://github.com/peeweeh/anno-117-super-specialists) 3.0.0+.
 
-## Not yet confirmed in game
+<details>
+<summary>Not yet confirmed in game</summary>
 
-The patches are checked offline against the real game files. These need a play test:
-- Neighbourhood bonus appears on residences, including around Albion's marsh warehouses
-- Whether bonuses from several warehouses stack
-- Aegyptus goods arrive on islands outside Aegyptus
-- Treasury pays 250,000 on every use
+- Neighbour bonus on homes, and whether warehouses stack
+- Aegyptus goods arriving outside Aegyptus
+- Treasury paying on every use
+</details>
 
-## Reference
+## 📚 More
 
-- [GUID catalog](references/guid.md)
-- [Changelog](CHANGELOG.md)
-- [MIT License](LICENSE)
+[Changelog](CHANGELOG.md) · [GUIDs](references/guid.md) · [MIT](LICENSE)
 
-## mod.io upload
+<details>
+<summary>mod.io upload fields</summary>
 
 - **Name:** Oddities
 - **Summary:** Buff warehouses, suspiciously healthy neighbours, two bottomless chests (materials and 250,000 Denarii) and very aggressive friendship.
 - **Release notes:** First release! The junk drawer is open. Warehouses lift, chests never empty, Uncle Crassus refuses to discuss the money.
-- **Description:** contents of [modio.html](modio.html)
-- **Logo and gallery:** [img/modio-cover-1.0.0.jpg](img/modio-cover-1.0.0.jpg)
 - **Tags:** gameplay, overpowered, warehouses, resources, diplomacy
-- **Maturity rating:** Everyone
-- **File:** `anno-117-oddities-v1.0.0.zip`, built by the release workflow when tag `v1.0.0` is pushed
-- **Changelog:** the matching entry in [CHANGELOG.md](CHANGELOG.md)
+- **Images:** [cover](img/modio-cover-1.0.0.jpg)
+- **Description:** [modio.html](modio.html)
+</details>
